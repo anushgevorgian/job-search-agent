@@ -1,0 +1,4 @@
+openai
+google-search-results
+python-telegram-bot
+python-dotenv

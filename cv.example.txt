@@ -1,0 +1,44 @@
+Anush Gevorgyan 
+Location: Yerevan,Armenia 
+Email:anushgevorgyannn@gmail.com 
+LinkedIn:linkedin.com/in/anoushgevorgian
+Phone: +374 95772299
+Languages: English (TOEFL 107), Armenian (Native), Russian (B2)
+Data professional with 5+ years of experience in banking, fintech, and trading, using SQL and Python to analyze datasets and solve complex data problems. Experienced in analyzing large-scale datasets, building predictive models, and developing data-driven solutions. Currently expanding my expertise through a Product Management course, with a strong interest in building products that solve real customer and business needs. Recognized for a structured approach, strong analytical and programming skills, and the ability to communicate effectively with both technical and non-technical stakeholders.
+Summary 
+Programming: Python (pandas, NumPy, scikit‑learn, PyTorch, TensorFlow), SQL, R
+Machine Learning: Model development (risk modeling, time‑series forecasting), feature engineering, automation, tuning and evaluation, LLMs
+Data Analytics: Big data, time-series, statistical analysis, data quality validation 
+Product:Agile, Scrum, PLM, Figma, 
+Technical Skills 
+Professional Experience 
+Data Scientist – Ardshinbank, Yerevan, Armenia 
+Mar 2024 – Present
+* Developing predictive models for credit‑risk assessment, fraud detection and portfolio analysis using Python and machine‑learning algorithms.
+* Querying and analyzing large banking datasets using SQL to support model development, identifying data inconsistencies, investigating data issues, feature engineering.
+* Partnering with risk, business, and engineering stakeholders to define technical and analytical requirements, translating them into scalable data solutions.
+* Monitoring model inputs and analytical datasets to ensure accuracy, completeness, and consistency across production processes.
+* Producing technical documentation and communicating findings to both technical and non-technical stakeholders.
+
+* Machine Learning Engineer – Plat.AI, Yerevan, Armenia 
+* Apr 2022 – Mar 2024
+* Engineered a machine‑learning automation platform for fintech risk scoring, including feature preprocessing, model training, hyper‑parameter tuning and deployment. 
+* Designed and implemented scalable model‑training pipelines (toolset: Python, SQL, Docker, Git)
+* Supported API development for model serving and collaborated with software engineers to ensure robust integration with client systems. 
+Dedicated Trading Specialist – SoftConstruct Armenia, Yerevan, Armenia
+Oct 2020 – Jan 2022
+* Performed market and trading data analysis to support strategic decisions; reports to monitor trends and risk exposures 
+* Developed analytical reports and visualizations to enhance data quality and accessibility across teams.
+* Provided ad‑hoc analyses and recommendations to management, improving trading strategies through data‑driven insights. 
+Head of External Relations – “Youth Opportunities Club” NGO, Yerevan, Armenia
+2019 – 2021
+* Led strategic communication and international collaboration, managing cross‑functional teams on fundraising and youth development projects. 
+* Coordinated initiatives with international partners, securing grants and expanding the organization’s impact. 
+* Presented program outcomes and proposals to stakeholders, honing communication and leadership skills. 
+Education & Training
+* Product Management Program, Armenian Code Academy - in process
+* EPIC Startup Incubator, American University of Armenia - 2023-2024 
+* Machine Learning Bootcamp, Armenian Code Academy - 2021-2022 
+* Master of Science courses in Data Science - Yerevan State University - 2022-2023
+* Bachelor of Science in Actuarial and Financial Mathematics, Yerevan State University - 2018-2022 
+* Phys‑Math School after Artashes Shahinyan
